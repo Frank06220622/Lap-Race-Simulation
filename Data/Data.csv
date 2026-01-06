@@ -1,0 +1,3 @@
+name,weight,base_fuel,distance
+ICE,1200,7,5
+Hybrid,1500,7,100
